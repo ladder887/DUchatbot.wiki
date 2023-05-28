@@ -12,9 +12,12 @@ DU_chatbot
 
 
 
-
-||[![BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/10.1.jpg)](https://www.crummy.com/software/BeautifulSoup/)|||
-|:---:|:---:|:---:|:---:|
+|[![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
+|[![BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/10.1.jpg)](https://www.crummy.com/software/BeautifulSoup/)
+|<a href="https://aws.amazon.com/ko/" target="_blank">
+    <img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="30%" height="30%" title="" alt="AWS"></img><br/>
+<a>|
+|:---:|:---:|:---:|
 |a|a|a|
 
 ## 3️⃣ 개발환경
