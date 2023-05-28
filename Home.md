@@ -27,8 +27,9 @@ DU_chatbot
 <a>
 
 ### Flask
-<a href="https://ubuntu.com/" target="_blank">
-    <img src= https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ubuntu-logo-2022.svg/250px-Ubuntu-logo-2022.svg.png width="30%" height="30%" title="" alt="AWS"></img><br/>
+<a href="https://flask.palletsprojects.com" target="_blank">
+    <img src= <a href="https://ubuntu.com/" target="_blank">
+    <img src= https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ubuntu-logo-2022.svg/250px-Ubuntu-logo-2022.svg.png width="30%" height="30%" title="" alt="Flask"></img><br/>
 <a>
 
 [![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png)](https://flask.palletsprojects.com/en/2.3.x/)(width="30%" height="30%")
