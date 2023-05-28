@@ -16,7 +16,7 @@ DU_chatbot
 ### BeautifulSoup
 [![BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/10.1.jpg)](https://www.crummy.com/software/BeautifulSoup/)
 ### AWS
-[![AWS](https://a0.awsstatic.com/libra-css/images/logos/aws_smile-header-desktop-en-white_59x35.png)](https://aws.amazon.com/)
+[![AWS](https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg)](https://aws.amazon.com/)
 ### Ubuntu
 ### Flask
 ## 주요 기능
