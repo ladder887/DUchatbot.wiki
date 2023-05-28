@@ -28,12 +28,12 @@ DU_chatbot
 
 ### Flask
 <a href="https://flask.palletsprojects.com" target="_blank">
-    <img src= https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png width="30%" height="30%" title="" alt="Flask"></img><br/>
+    <img src= https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png width="30%" height="30%" title="" alt="Flask"></center></img><br/>
 <a>
 
 
 
-![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png): width="100" height="100"
+![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png)
 
 
 
