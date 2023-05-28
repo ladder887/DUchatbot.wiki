@@ -33,7 +33,7 @@ DU_chatbot
 
 
 
-![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png){: width="100" height="100"}
+![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png)[: width="100" height="100"]
 
 
 
