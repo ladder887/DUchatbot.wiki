@@ -45,4 +45,3 @@ Link: [Google][googlelink]
 
 [참1]: https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008
 ![참2][참1]
-[참1]: https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008
