@@ -2,7 +2,7 @@ DU_chatbot
 -----
 # 1️⃣ 팀 이름 or 챗봇 이름
 
-## 팀 구성원
+## 2️⃣3️⃣4️⃣5️⃣6️⃣ 팀 구성원
 ### 이현우(팀장)
 * AWS 서버구축 및 연동
 ### 박기민
@@ -10,7 +10,7 @@ DU_chatbot
 ### 박은영
 * 미정
 
-## 개발환경
+## 3️⃣ 개발환경
 ### Python
 [![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
 ### BeautifulSoup
