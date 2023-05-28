@@ -19,6 +19,7 @@ DU_chatbot
 <a href="https://aws.amazon.com/ko/" height="5" width="10" target="_blank">
     <img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="30%" height="30%" title="" alt="AWS"></img><br/>
 <a>
+
 ### Ubuntu
 ### Flask
 ## 4️⃣ 주요 기능
