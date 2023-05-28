@@ -33,7 +33,7 @@ DU_chatbot
 
 [id]: URL "Optional Title here"
 
-<img src=https://a0.awsstatic.com/libra-css/images/logos/aws_smile-header-desktop-en-white_59x35.png width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src=https://www.google.com/search?q=AWS&sxsrf=APwXEdfIGbGELSn21Z6St3GckocnVVvbkg:1685272236447&tbm=isch&source=iu&ictx=1&vet=1&fir=y7YuVGLnyYxPiM%252CZluamlLHuQ4WCM%252C%252Fm%252F0rznzt1&usg=AI4_-kR-b86hwfnMuzovT40LjwUUNIb8Bw&sa=X&ved=2ahUKEwiM_IKo8Jf_AhWfq1YBHcveAJAQ_B16BAhCEAI#imgrc=y7YuVGLnyYxPiM width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 Link: [Google][googlelink]
 
