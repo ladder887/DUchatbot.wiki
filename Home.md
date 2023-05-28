@@ -43,12 +43,6 @@ DU_chatbot
 
 ## 5️⃣개발환경
 ### Python
-
-<a href="https://www.python.org/" target="_blank">
-    <img src= https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008 width="30%" height="30%" title="" alt="AWS"></img><br/>
-<a>
-
-
 [![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
 ### BeautifulSoup
 [![BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/10.1.jpg)](https://www.crummy.com/software/BeautifulSoup/)
