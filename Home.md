@@ -11,20 +11,20 @@ DU_chatbot
 ## 3️⃣ 개발환경
 ### Python
 [![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
-### BeautifulSoup
+ BeautifulSoup
 [![BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/10.1.jpg)](https://www.crummy.com/software/BeautifulSoup/)
-### AWS
+ AWS
 <a href="https://aws.amazon.com/ko/" target="_blank">
     <img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="30%" height="30%" title="" alt="AWS"></img><br/>
 <a>
 
-### Ubuntu
+ Ubuntu
 <a href="https://ubuntu.com/" target="_blank">
     <img src= https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png width="30%" height="30%" title="" alt="AWS"></img><br/>
 <a>
 
 [![Ubuntu](https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png)](https://ubuntu.com/)
-### Flask
+ Flask
 ## 4️⃣ 주요 기능
 ### 복지관 식당 메뉴 알림
 ### 학사일정 공지 알림
