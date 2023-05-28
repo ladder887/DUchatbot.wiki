@@ -28,12 +28,20 @@ DU_chatbot
   - [cafeteria.py]
     - 복지관 메뉴 공지 코드
 
+## 4️⃣브랜치별 역할
+  - master
+    - 배포를 위한 최종적인 브랜치
+  - feature
+    - 배포하기 전 각 기능 연동 및 오류 수정을 위한 브랜치
+  - YE
+    - 복지관 메뉴관련 브랜치
+  - GM
+    - 학사 일정 공지 관련 브랜치
 
 
 
 
-
-##  개발환경
+## 5️⃣개발환경
 ### Python
 [![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
 ### BeautifulSoup
@@ -55,11 +63,13 @@ DU_chatbot
 
 
 
+## 6️⃣팀 구성원
+|팀장|팀원|팀원|
+|:---:|:---:|:---:|
+|이현우|박기민|박은영|
+|AWS 서버구축 및 연동|학사 공지 파트 및 위키 작성|복지관 메뉴 파트 및 PPT작성|
 
 
-##  주요 기능
-### 복지관 식당 메뉴 알림
-### 학사일정 공지 알림
 ***
 #GitHub Link
 [DU_chatbot](https://github.com/ladder887/DU_chatbot.git)
