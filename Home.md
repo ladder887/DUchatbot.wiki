@@ -12,9 +12,7 @@ DU_chatbot
 
 
 
-|[![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
-|
-||
+|[![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)|||
 |:---:|:---:|:---:|
 |a|a|a|
 
