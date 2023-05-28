@@ -8,13 +8,6 @@ DU_chatbot
 |팀장|팀원|팀원|
 |AWS 서버구축 및 연동|미정|미정|
 
-### 이현우(팀장)
-* AWS 서버구축 및 연동
-### 박기민
-* 미정
-### 박은영
-* 미정
-
 ## 3️⃣ 개발환경
 ### Python
 [![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
