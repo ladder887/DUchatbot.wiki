@@ -1,4 +1,4 @@
-Welcome to the DU_chatbot wiki!
+DU_chatbot
 -----
 # 팀 이름 or 챗봇 이름
 
@@ -19,6 +19,6 @@ Welcome to the DU_chatbot wiki!
 ## 주요 기능
 ### 복지관 식당 메뉴 알림
 ### 학사일정 공지 알림
-
+***
 #GitHub Link
 [DU_chatbot](https://github.com/ladder887/DU_chatbot.git)
