@@ -28,7 +28,7 @@ DU_chatbot
 
 ### Flask
 <a href="https://flask.palletsprojects.com" target="_blank">
-    <img src= https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png width="30%" height="30%" title="" alt="Flask"></img><br/></center>
+    <img src= https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png width="30%" height="30%" title="" alt="Flask"></center><br/>
 <a>
 
 
