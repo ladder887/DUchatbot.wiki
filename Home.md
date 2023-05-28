@@ -2,7 +2,7 @@ DU_chatbot
 -----
 # 1️⃣ 팀 이름 or 챗봇 이름
 
-## 2️⃣3️⃣4️⃣5️⃣6️⃣ 팀 구성원
+## 2️⃣팀 구성원
 ### 이현우(팀장)
 * AWS 서버구축 및 연동
 ### 박기민
@@ -19,7 +19,7 @@ DU_chatbot
 [![AWS](https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg)](https://aws.amazon.com/)
 ### Ubuntu
 ### Flask
-## 주요 기능
+## 4️⃣ 주요 기능
 ### 복지관 식당 메뉴 알림
 ### 학사일정 공지 알림
 ***
