@@ -22,3 +22,15 @@ DU_chatbot
 ***
 #GitHub Link
 [DU_chatbot](https://github.com/ladder887/DU_chatbot.git)
+
+
+
+***
+[link keyword][id]
+
+[id]: URL "Optional Title here"
+
+// code
+Link: [Google][googlelink]
+
+[googlelink]: https://google.com "Go google"
