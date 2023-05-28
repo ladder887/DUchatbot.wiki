@@ -1,0 +1,24 @@
+Welcome to the DU_chatbot wiki!
+-----
+# 팀 이름 or 챗봇 이름
+
+## 팀 구성원
+### 이현우(팀장)
+* AWS 서버구축 및 연동
+### 박기민
+* 미정
+### 박은영
+* 미정
+
+## 개발환경
+### Python
+### BeautifulSoup
+### AWS
+### Ubuntu
+### Flask
+## 주요 기능
+### 복지관 식당 메뉴 알림
+### 학사일정 공지 알림
+
+#GitHub Link
+[DU_chatbot](https://github.com/ladder887/DU_chatbot.git)
