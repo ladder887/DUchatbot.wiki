@@ -23,7 +23,7 @@ DU_chatbot
 
 ### Ubuntu
 <a href="https://ubuntu.com/" target="_blank">
-    <img src= https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png width="30%" height="30%" title="" alt="AWS"></img><br/>
+    <img src= https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ubuntu-logo-2022.svg/250px-Ubuntu-logo-2022.svg.png width="30%" height="30%" title="" alt="AWS"></img><br/>
 <a>
 
 [![Ubuntu](https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png)](https://ubuntu.com/)
