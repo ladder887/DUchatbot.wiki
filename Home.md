@@ -9,7 +9,7 @@ DU_chatbot
 |AWS 서버구축 및 연동|미정|미정|
 
 ## 3️⃣ 개발환경
-### Python
+ Python
 [![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)](https://www.python.org/)
  BeautifulSoup
 [![BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/10.1.jpg)](https://www.crummy.com/software/BeautifulSoup/)
