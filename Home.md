@@ -26,8 +26,8 @@ DU_chatbot
     <img src= https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ubuntu-logo-2022.svg/250px-Ubuntu-logo-2022.svg.png width="30%" height="30%" title="" alt="AWS"></img><br/>
 <a>
 
-[![Ubuntu](https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png)](https://ubuntu.com/)
 ### Flask
+[![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png)](https://flask.palletsprojects.com/en/2.3.x/)
 ## 4️⃣ 주요 기능
 ### 복지관 식당 메뉴 알림
 ### 학사일정 공지 알림
