@@ -1,5 +1,5 @@
 - [[Home]]
-- [[팀 구성원]] https://github.com/ladder887/DU_chatbot/wiki#%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5
+- [[팀 구성원]] (https://github.com/ladder887/DU_chatbot/wiki#%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 - [[개발환경]]
   - [[Python]]
   - [[BeautifulSoup]]
