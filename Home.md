@@ -21,6 +21,7 @@ DU_chatbot
 <a>
 
 ### Ubuntu
+[![Ubuntu](https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png)](https://ubuntu.com/)
 ### Flask
 ## 4️⃣ 주요 기능
 ### 복지관 식당 메뉴 알림
