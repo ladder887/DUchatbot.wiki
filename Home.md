@@ -42,3 +42,6 @@ DU_chatbot
 Link: [Google][googlelink]
 
 [googlelink]: https://google.com "Go google"
+
+![test1][test2]
+[test2]: [Ubuntu](https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png)](https://ubuntu.com/)
