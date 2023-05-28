@@ -33,7 +33,7 @@ DU_chatbot
 
 [id]: URL "Optional Title here"
 
-<img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="100%" height="100%" title="px(픽셀) 크기 설정" alt="AWS"></img><br/>
+<img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="20%" height="20%" title="px(픽셀) 크기 설정" alt="AWS"></img><br/>
 
 Link: [Google][googlelink]
 
