@@ -49,17 +49,17 @@ DU_chatbot
 ### AWS
 <a href="https://aws.amazon.com/ko/" target="_blank">
     <img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="30%" height="30%" title="" alt="AWS"></img><br/>
-<a>
+</a>
 
 ### Ubuntu
 <a href="https://ubuntu.com/" target="_blank">
     <img src= https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ubuntu-logo-2022.svg/250px-Ubuntu-logo-2022.svg.png width="30%" height="30%" title="" alt="AWS"></img><br/>
-<a>
+</a>
 
 ### Flask
 <a href="https://flask.palletsprojects.com" target="_blank">
     <img src= https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png width="30%" height="30%" title="" alt="Flask"></img><br/>
-<a>
+</a>
 
 
 
