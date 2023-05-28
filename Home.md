@@ -32,9 +32,9 @@ DU_chatbot
 [link keyword][id]
 
 [id]: URL "Optional Title here"
-
-<img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="30%" height="30%" title="px(픽셀) 크기 설정" alt="AWS"></img><br/>
-
+<a href="https://dullyshin.github.io/" height="5" width="10" target="_blank">
+    <img src= https://i.namu.wiki/i/4fpV11IAU5mL9jZ_wJqw2VUVpD06PlUQgd2fkSYisRnNjvHMa6HGjbayBjVhtTIbBofybXabYsCvJ0JMJjm0XeuDo8LhTDZmMWkqElr9bfewR52G01g7lSgAAeDSn8d5uRSCMGTXAuhVTH-16ykAaA.svg width="30%" height="30%" title="px(픽셀) 크기 설정" alt="AWS"></img><br/>
+<a>
 Link: [Google][googlelink]
 
 [googlelink]: https://google.com "Go google"
