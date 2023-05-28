@@ -27,7 +27,7 @@ DU_chatbot
 <a>
 
 ### Flask
-[![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png")](https://flask.palletsprojects.com/en/2.3.x/) (width="30%" height="30%")
+[![Flask](https://flask.palletsprojects.com/en/2.3.x/_images/flask-horizontal.png")](https://flask.palletsprojects.com/en/2.3.x/)(width="30%" height="30%")
 ## 4️⃣ 주요 기능
 ### 복지관 식당 메뉴 알림
 ### 학사일정 공지 알림
