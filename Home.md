@@ -35,7 +35,7 @@ DU_chatbot
 
 
 
-
+![ㅋ](https://cdn.discordapp.com/attachments/1106069421212053534/1112357943975890985/image.png)
 
 ## 4️⃣ 주요 기능
 ### 복지관 식당 메뉴 알림
