@@ -12,7 +12,7 @@ DU_chatbot
 
 ## 개발환경
 ### Python
-![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008)
+![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1576869008"Python")
 ### BeautifulSoup
 ### AWS
 ### Ubuntu
