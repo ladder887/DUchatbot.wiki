@@ -15,7 +15,7 @@ DU_chatbot
 ## 2️⃣기능
 
   - 학사 일정 공지
-    <br></center><img src="https://cdn.discordapp.com/attachments/1106069421212053534/1112687167148400641/20230529_191552_4.png" width="30%" height="30%"></center>
+    <br></center><img src="https://cdn.discordapp.com/attachments/1106069421212053534/1112687167148400641/20230529_191552_4.png" width="30%" height="30%"></img></center><br>
   - 학식당 메뉴 알림
     - 이미지 & 사용 설명
 
