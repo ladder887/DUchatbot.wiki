@@ -15,7 +15,7 @@ DU_chatbot
 ## 2️⃣기능
 
   - 복지관 식당 메뉴 알림
-    - <img src="/img/myImg.png" width="30%" height="30%">
+    - <img src="https://cdn.discordapp.com/attachments/1106069421212053534/1112681721201168415/IMG_9349.png" width="30%" height="30%">
   - 학사 일정 공지
     - 이미지 & 사용 설명
 
