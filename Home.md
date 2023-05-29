@@ -15,20 +15,19 @@ DU_chatbot
 ## 2️⃣기능
 
   - 학사 일정 공지
-    <br><img src="https://www.notion.so/DU_chatbot_IMG_file-6327ef014e054c748bbdff3959e287c3?pvs=4#12a3afe8be824cc49926df54dbe83232" width="30%" height="30%"><br>
-    <img src="https://colab.research.google.com/c4e9cb92-532b-4372-be0e-728b38db05a4" width="30%" height="30%"><br>
-    <img src="https://colab.research.google.com/222249c5-0c09-4ddd-bd25-c7938bf305e6" width="30%" height="30%"><br>
+    - 학사일정을 올해, 월별로 간편히 찾아볼 수 있다.
+    - 학사 공지를 카테고리별로 나누어 볼 수 있다.
   - 학식당 메뉴 알림
-    - 이미지 & 사용 설명
-
+    - 복지관과 웅지관의 학식당의 금일 메뉴와 한 주간의 식단을 알아볼 수 있다.
+    
 ## 3️⃣파일별 역할
 
   - [main.py]
-    - 메인코드 설명문 
+    - 플래스크 웹서버를 위한 코드
   - [haksa.py]
-    - 학사 일정 공지 코드 설명
+    - 학사 일정과 학사 공지를 위한 코드
   - [cafeteria.py]
-    - 학식당 메뉴 공지 코드 설명
+    - 웅지관, 복지관 학식당 메뉴 공지를 위한 코드
 
 ## 4️⃣브랜치별 역할
   - master
