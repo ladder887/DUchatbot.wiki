@@ -71,9 +71,6 @@ DU_chatbot
 |AWS 서버구축 및 연동|학사 공지 파트 및 위키 작성|학식당 메뉴 파트 및 PPT작성|
 
 
-***
-# GitHub Link
-[DU_chatbot](https://github.com/ladder887/DU_chatbot.git)
 
 
 
