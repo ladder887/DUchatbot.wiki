@@ -15,9 +15,9 @@ DU_chatbot
 ## 2️⃣기능
 
   - 학사 일정 공지
-    <br><img src="blob:https://colab.research.google.com/9748eba4-3f30-441f-8702-40449ebe7159" width="30%" height="30%"><br>
-    <img src="blob:https://colab.research.google.com/c4e9cb92-532b-4372-be0e-728b38db05a4" width="30%" height="30%"><br>
-    <img src="blob:https://colab.research.google.com/222249c5-0c09-4ddd-bd25-c7938bf305e6" width="30%" height="30%"><br>
+    <br><img src="https://colab.research.google.com/9748eba4-3f30-441f-8702-40449ebe7159" width="30%" height="30%"><br>
+    <img src="https://colab.research.google.com/c4e9cb92-532b-4372-be0e-728b38db05a4" width="30%" height="30%"><br>
+    <img src="https://colab.research.google.com/222249c5-0c09-4ddd-bd25-c7938bf305e6" width="30%" height="30%"><br>
   - 학식당 메뉴 알림
     - 이미지 & 사용 설명
 
