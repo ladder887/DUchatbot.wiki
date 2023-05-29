@@ -14,8 +14,8 @@ DU_chatbot
 
 ## 2️⃣기능
 
-  - 복지관 식당 메뉴 알림<br>
-    <img src="https://cdn.discordapp.com/attachments/1106069421212053534/1112687167148400641/20230529_191552_4.png" width="30%" height="30%">
+  - 복지관 식당 메뉴 알림
+    </br><img src="https://cdn.discordapp.com/attachments/1106069421212053534/1112687167148400641/20230529_191552_4.png" width="30%" height="30%">
   - 학사 일정 공지
     - 이미지 & 사용 설명
 
